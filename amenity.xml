@@ -1,0 +1,10 @@
+"id","name","model_id:id","group_id:id","perm_read","perm_write","perm_create","perm_unlink"
+access_user_smk_room,access_user_smk_room,model_smk_room,hotel_mgmt.group_hotel_user,1,0,0,0
+access_manager_smk_room,access_manager_smk_room,model_smk_room,hotel_mgmt.group_hotel_manager,1,1,1,1
+access_admin_smk_room,access_admin_smk_room,model_smk_room,base.group_system,1,1,1,1
+access_user_smk_amenity_type,access_user_smk_amenity_type,model_smk_amenity_type,hotel_mgmt.group_hotel_user,1,0,0,0
+access_manager_smk_amenity_type,access_manager_smk_amenity_type,model_smk_amenity_type,hotel_mgmt.group_hotel_manager,1,1,1,1
+access_admin_smk_amenity_type,access_admin_smk_amenity_type,model_smk_amenity_type,base.group_system,1,1,1,1
+access_user_smk_maintenance,access_user_smk_maintenance,model_smk_maintenance,hotel_mgmt.group_hotel_user,1,0,0,0
+access_manager_smk_maintenance,access_manager_smk_maintenance,model_smk_maintenance,hotel_mgmt.group_hotel_manager,1,1,1,1
+access_admin_smk_maintenance,access_admin_smk_maintenance,model_smk_maintenance,base.group_system,1,1,1,1
